@@ -169,7 +169,8 @@
        stayed sitting on top of Add to cart. */
     new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
-        var past = e.boundingClientRect.top < 0 && !e.isIntersecting;
+        // WR11: show whenever the main button is off screen (it sits ~2 screens down on phones).
+        var past = !e.isIntersecting;
         bar.classList.toggle('is-visible', past);
       });
     }, { threshold: 0 }).observe(anchor);
@@ -209,15 +210,34 @@
   function checkpoints() {
     var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
     function addDays(d, n) { var x = new Date(d.getTime()); x.setDate(x.getDate() + n); return x; }
+    function addBiz(d, n) {
+      var x = new Date(d.getTime());
+      while (n > 0) { x.setDate(x.getDate() + 1); if (x.getDay() !== 0 && x.getDay() !== 6) n--; }
+      return x;
+    }
     function fmt(d) { return MON[d.getMonth()] + ' ' + d.getDate(); }
 
+    var now = new Date(), latest = null;
     $$('[data-checkpoint]').forEach(function (el) {
-      var now = new Date();
       var min = parseInt(el.dataset.min || '0', 10);
       var max = parseInt(el.dataset.max || '0', 10);
-      var a = addDays(now, min), b = addDays(now, max);
+      // Dispatch is 1–2 business days (FAQ); [data-biz] steps skip weekends.
+      var add = el.hasAttribute('data-biz') ? addBiz : addDays;
+      var a = add(now, min), b = add(now, max);
       el.textContent = (min === max) ? fmt(a) : fmt(a) + ' – ' + fmt(b);
+      if (!latest || b > latest) latest = b;
     });
+
+    // Gift buyers: only say it when it's true — the latest delivery date lands after Dec 24.
+    var xmas = new Date(now.getFullYear(), 11, 24, 23, 59);
+    var box = $('.checkpoints');
+    if (box && latest && now < xmas && latest > xmas && !$('.checkpoints__note')) {
+      var p = document.createElement('p');
+      p.className = 'checkpoints__note';
+      p.textContent = 'Ordering as a gift? This window ends after Dec 25.';
+      p.style.cssText = 'margin:.6rem 0 0;font-size:.85rem;opacity:.75;text-align:center';
+      box.insertAdjacentElement('afterend', p);
+    }
   }
 
   /* ---------------------------------------------------------- scroll reveal */

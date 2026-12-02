@@ -264,7 +264,8 @@
       // Next frame, so the opacity transition has a start value to move from.
       requestAnimationFrame(function () { wrap.classList.add('is-open'); });
       var input = host.querySelector('input[type="email"]');
-      if (input) input.focus();
+      // Touch screens: don't pop the keyboard over the page the reader is mid-way through.
+      if (input && fine) input.focus();
       document.addEventListener('keydown', onKey);
       wrap.querySelector('.lbx__x').addEventListener('click', close);
       wrap.addEventListener('click', function (e) { if (e.target === wrap) close(); });
@@ -279,7 +280,7 @@
       window.addEventListener('scroll', function () {
         var h = document.documentElement;
         var depth = (h.scrollTop + window.innerHeight) / h.scrollHeight;
-        if (depth >= 0.7) open();
+        if (depth >= 0.9) open();
       }, { passive: true });
     }
   }

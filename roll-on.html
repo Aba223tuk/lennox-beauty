@@ -535,8 +535,8 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
     'ro-v-scrub':  '<b>Still scrubbing</b> after you shave?',
     'ro-v-pads':   '<b>If you shave:</b> no bottle, no cotton pads. One roll.',
     'ro-v-shelf':  '<b>If you shave:</b> swap the shelf for one roll.',
-    'ro-v-ba1':    '<b>Before: a scrub, a bottle, pads.</b> After: one roll.',
-    'ro-v-ba2':    '<b>Shave or wax?</b> Your shelf, after: one roll, after you shave or from day two after you wax.',
+    'ro-v-ba1':    '<b>The scrub. The toner. The cotton pads.</b> Now it\'s shave, roll, done.',
+    'ro-v-ba2':    '<b>The scrub. The toner. The cotton pads.</b> Now it\'s shave, roll, done.',
     'ro-v-story':  '<b>If you shave:</b> you shouldn\'t need ten things to fix one problem.',
     /* Round 3, 2026-11-20 — from the competitor teardown (brain: Roll-On - Competitor
        Creatives Nov 20 2026). 'tried' replaces ro-v-shelf in cell A; 'reviews' is bench. */
@@ -562,9 +562,11 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
     'ro-v-waxtue': '<b>Waxed Saturday.</b> From day two, one roll.',
     /* CT2 native image ads, 2026-11-26 (Illia's set; replace ad set A us-vs-them). Taglines echo
        each image's caption for headline congruence. */
-    'ro-n-cover':  '<b>For the look of bumps after you shave.</b> One roll, nothing to rinse.',
-    'ro-n-shorts': '<b>Strawberry legs after shaving?</b> Roll it on right after you shave.',
-    'ro-n-pool':   '<b>Bikini line bumps after shaving or waxing?</b> One roll, then done.'
+    /* WR11 12-01: all 3 now echo the ads' shared headline "If your bumps come back two days
+       after you shave" (scent match beats per-image captions). */
+    'ro-n-cover':  '<b>Bumps two days after you shave?</b> Same spot, every time. One roll after the shave, nothing to rinse.',
+    'ro-n-shorts': '<b>Bumps two days after you shave?</b> Same spot, every time. One roll after the shave, nothing to rinse.',
+    'ro-n-pool':   '<b>Bumps two days after you shave?</b> Same spot, every time. One roll after the shave, nothing to rinse.'
   };
   (function(){
     var ad = '';
@@ -698,7 +700,7 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
         </div>
         <div class="checkpoints__step">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h13v10H1zM14 9h4l3 3v4h-7z"/><circle cx="5.5" cy="18.5" r="1.8"/><circle cx="17.5" cy="18.5" r="1.8"/></svg>
-          <span class="checkpoints__top" data-checkpoint data-min="1" data-max="2">—</span>
+          <span class="checkpoints__top" data-checkpoint data-biz data-min="1" data-max="2">—</span>
           <span class="checkpoints__bottom">Dispatched</span>
         </div>
         <div class="checkpoints__step">
