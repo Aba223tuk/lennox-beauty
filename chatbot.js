@@ -16,9 +16,10 @@
   var ON_DRILL = /nail-drill/.test(location.pathname);
   var ON_LASH = /lash-kit/.test(location.pathname);
   var ON_ROLL = /roll-on/.test(location.pathname);
-  var SHOP_URL = ON_DRILL ? '/nail-drill' : ON_LASH ? '/lash-kit' : ON_ROLL ? '/roll-on' : '/silk-serum';
+  var ON_LINE = /line-smoother/.test(location.pathname);
+  var SHOP_URL = ON_DRILL ? '/nail-drill' : ON_LASH ? '/lash-kit' : ON_ROLL ? '/roll-on' : ON_LINE ? '/line-smoother' : '/silk-serum';
   var PRODUCT = ON_DRILL ? 'The Nail Drill' : ON_LASH ? 'The Lash Kit'
-              : ON_ROLL ? 'The Smoothing Roll-On' : 'The Silk Serum';
+              : ON_ROLL ? 'The Smoothing Roll-On' : ON_LINE ? 'The Line Smoother' : 'The Silk Serum';
 
   /* ---------- styles (brand tokens mirrored from the site) ---------- */
   var css = [
@@ -205,7 +206,31 @@
     T.buy = T.d_buy;
   }
 
-  var CHIPS_MAIN = ON_ROLL ? [
+  /* Line Smoother. Answers must match line-smoother.html: 60 days, 8-15 days, makeup prep,
+     appearance wording only - no Botox, no "reduces wrinkles". */
+  if (ON_LINE) {
+    T.greet = "Hi, I am the Lennox assistant.\nAsk me anything about The Line Smoother - how to use it, where it goes, the 60 days, or when it would arrive.\n\nWhat would you like to know?";
+    T.what = "The Line Smoother is a 15g makeup primer for fine lines. Glide the gold tip along the line, pat it in, wait a minute, then foundation - it fills the look of the line so makeup sits smooth instead of settling in.";
+    T.pricing = "<b>The Line Smoother</b>\n\n\u2022 1 tube - $34.99\n\u2022 2 tubes - $54.99 ($27.50 each)\n\u2022 Buy 2, get 1 free - $69.98 ($23.33 each)\n\nFree US shipping, and 60 days to change your mind.";
+    T.howto = "1. Skin care first, let it sink in.\n2. Glide the gold tip along each line - a thin layer.\n3. Pat in, wait a minute, then foundation.\n\nIt also works over makeup to touch up.";
+    T.ingredients = "Glycerin, panthenol (pro-vitamin B5) and arginine. Alcohol-free and fragrance-free.";
+    T.box = "One 15g tube per pack you choose, in a cream box printed Line Smoother. The Lennox name is not on the box.";
+    T.ls_where = "Crow's feet, under the eyes, above the lip, forehead lines, between the brows - anywhere foundation settles into a line.\n\nKeep it out of the eye itself, and off broken skin.";
+    T.refund = "Sixty days from the day it lands. Every cent back and you keep the tube - nothing to post, no form.\n\nEmail " + EMAIL_LINK + ".";
+    T.guarantee = T.refund;
+    T.ship = "Free US shipping, tracked. Dispatched in 1-2 business days, delivered 7-13 days after that.\n\nThe real dates are printed on the page, counted from today.";
+    T.shipping = T.ship;
+    T.parcel = T.box;
+    T.buy = T.pricing;
+  }
+
+  var CHIPS_MAIN = ON_LINE ? [
+    ['How do I use it?', 'howto'],
+    ['Where does it go?', 'ls_where'],
+    ['Price', 'pricing'],
+    ['When would it arrive?', 'ship'],
+    ['The 60 days', 'refund']
+  ] : ON_ROLL ? [
     ['Where does it go?', 'r_where'],
     ['Will it sting?', 'r_sting'],
     ['When would it arrive?', 'ship'],
@@ -230,7 +255,7 @@
     ['How to use', 'howto']
   ];
   var CHIPS_AFTER = [
-    [ON_DRILL || ON_LASH || ON_ROLL ? 'Buy it' : 'Claim the offer', 'buy'],
+    [ON_DRILL || ON_LASH || ON_ROLL || ON_LINE ? 'Buy it' : 'Claim the offer', 'buy'],
     ['Shipping', 'shipping'],
     ['Guarantee', 'guarantee'],
     ['Talk to a human', 'support']
@@ -417,7 +442,7 @@
       '</div>' +
       '<div class="lcb-msgs" aria-live="polite"></div>' +
       '<div class="lcb-foot">' +
-      '<input class="lcb-in" type="text" placeholder="Ask about the ' + (ON_DRILL ? 'drill' : ON_ROLL ? 'roll-on' : 'serum') + '…" aria-label="Ask about ' + PRODUCT + '" maxlength="300">' +
+      '<input class="lcb-in" type="text" placeholder="Ask about the ' + (ON_DRILL ? 'drill' : ON_ROLL ? 'roll-on' : ON_LINE ? 'smoother' : 'serum') + '…" aria-label="Ask about ' + PRODUCT + '" maxlength="300">' +
       '<button class="lcb-send" type="button" aria-label="Send"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg></button>' +
       '</div>' +
       '<div class="lcb-brand">Automated assistant · <a href="mailto:' + EMAIL + '">' + EMAIL + '</a></div>' +

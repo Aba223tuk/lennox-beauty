@@ -12,6 +12,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://lennoxbeauty.com/line-smoother</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://lennoxbeauty.com/img/smoother/pack.webp</image:loc>
+      <image:title>The Line Smoother — 15g fine-line primer and box</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://lennoxbeauty.com/roll-on</loc>
     <lastmod>2026-10-11</lastmod>
     <changefreq>weekly</changefreq>

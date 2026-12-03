@@ -30,3 +30,6 @@ _wire_cart.py
 # the supply chain and the landed cost do not belong in it. Same rule as the
 # untouched supplier images above.
 sourcing/
+
+# Line Smoother working PNGs (large, AI/supplier sources). Shipped versions are the .webp files.
+img/smoother/_src/
