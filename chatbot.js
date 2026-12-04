@@ -213,7 +213,7 @@
     T.what = "The Line Smoother is a 15g makeup primer for fine lines. Glide the gold tip along the line, pat it in, wait a minute, then foundation - it fills the look of the line so makeup sits smooth instead of settling in.";
     T.pricing = "<b>The Line Smoother</b>\n\n\u2022 1 tube - $34.99\n\u2022 2 tubes - $54.99 ($27.50 each)\n\u2022 Buy 2, get 1 free - $69.98 ($23.33 each)\n\nFree US shipping, and 60 days to change your mind.";
     T.howto = "1. Skin care first, let it sink in.\n2. Glide the gold tip along each line - a thin layer.\n3. Pat in, wait a minute, then foundation.\n\nIt also works over makeup to touch up.";
-    T.ingredients = "Glycerin, panthenol (pro-vitamin B5) and arginine. Alcohol-free and fragrance-free.";
+    T.ingredients = "Silica, sodium hyaluronate, niacinamide, vitamin C and caffeine. Silicone-free.";
     T.box = "One 15g tube per pack you choose, in a cream box printed Line Smoother. The Lennox name is not on the box.";
     T.ls_where = "Crow's feet, under the eyes, above the lip, forehead lines, between the brows - anywhere foundation settles into a line.\n\nKeep it out of the eye itself, and off broken skin.";
     T.refund = "Sixty days from the day it lands. Every cent back and you keep the tube - nothing to post, no form.\n\nEmail " + EMAIL_LINK + ".";

@@ -363,6 +363,9 @@ body.drawer-open{overflow:hidden}
 }
 @media(min-width:990px){.gallery__dots{display:none}}
 .gallery__dot{width:7px;height:7px;border-radius:50%;background:rgba(20,20,20,.22)}
+/* bigger tap areas for dots (mobile audit 2026-12-03) */
+.gallery__dot,.rev-car__dot{position:relative}
+.gallery__dot::before,.rev-car__dot::before{content:"";position:absolute;inset:-14px -4px}
 .gallery__dot.is-active{background:var(--ink)}
 .gallery__badge{
   position:absolute;top:12px;right:12px;z-index:3;

@@ -112,12 +112,12 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "The Line Smoother — targeted fine-line primer, 15g",
-  "description": "A targeted makeup primer for fine lines. A gold roller tip glides it along the line before foundation, so makeup sits smooth. Glycerin, panthenol and arginine. Alcohol-free, fragrance-free. 15g.",
+  "description": "A targeted makeup primer for fine lines. A gold roller tip glides it along the line before foundation, so makeup sits smooth. Silica, sodium hyaluronate, niacinamide, vitamin C and caffeine. Silicone-free. 15g.",
   "sku": "LB-LINE",
   "image": [
     "https://lennoxbeauty.com/img/smoother/pack.webp",
-    "https://lennoxbeauty.com/img/smoother/g-fill.webp",
-    "https://lennoxbeauty.com/img/smoother/g-inside.webp"
+    "https://lennoxbeauty.com/img/smoother/g-pain.webp",
+    "https://lennoxbeauty.com/img/smoother/g-ingr.webp"
   ],
   "brand": { "@type": "Brand", "name": "Lennox Beauty" },
   "offers": {
@@ -192,6 +192,7 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
      without/with toggle, and photo cards for where it goes. */
   .gallery__stage{position:relative}
   .gallery__seal{position:absolute;left:12px;top:12px;z-index:3;width:74px;height:74px;border-radius:50%;background:var(--sb-dark,#1e1914);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1;box-shadow:0 3px 10px rgba(0,0,0,.18);pointer-events:none}
+  .gallery__seal{transition:opacity .2s}.gallery__seal.is-off{opacity:0}
   .gallery__seal b{font-family:var(--sb-cond);font-size:1.6rem;font-weight:900}
   .gallery__seal span{font-size:.56rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;margin-top:2px}
   @media(min-width:760px){.gallery__seal{width:92px;height:92px;left:16px;top:16px}.gallery__seal b{font-size:2rem}.gallery__seal span{font-size:.64rem}}
@@ -323,12 +324,12 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
         <!-- Same sequence as the roll-on: product, pain, formula, use, how-to, guarantee, lifestyle. -->
         <div class="gallery__slides" id="galleryMain">
           <div class="gallery__slide"><img src="/img/smoother/pack-800.webp" srcset="/img/smoother/pack-400.webp 400w, /img/smoother/pack-800.webp 800w, /img/smoother/pack.webp 1400w" sizes="(min-width:1400px) 784px, (min-width:990px) calc(100vw - 610px), (min-width:640px) calc(100vw - 80px), calc(100vw - 40px)" width="1400" height="1400" fetchpriority="high" alt="The Line Smoother: a cream 15g tube with a gold roller tip, beside its box"></div>
-          <div class="gallery__slide"><img src="/img/smoother/g-pain-800.webp" srcset="/img/smoother/g-pain-400.webp 400w, /img/smoother/g-pain-800.webp 800w, /img/smoother/g-pain.webp 1400w" sizes="(min-width:1400px) 784px, (min-width:990px) calc(100vw - 610px), (min-width:640px) calc(100vw - 80px), calc(100vw - 40px)" width="1400" height="1400" alt="Foundation goes on fine, 1 PM doesn't: it settles into the lines, always beside the eyes and above the lip, and more powder makes it worse"></div>
-          <div class="gallery__slide"><img src="/img/smoother/g-inside-800.webp" srcset="/img/smoother/g-inside-400.webp 400w, /img/smoother/g-inside-800.webp 800w, /img/smoother/g-inside.webp 1400w" sizes="(min-width:1400px) 784px, (min-width:990px) calc(100vw - 610px), (min-width:640px) calc(100vw - 80px), calc(100vw - 40px)" width="1400" height="1400" alt="What's in it: glycerin, panthenol, arginine. Alcohol-free and fragrance-free"></div>
-          <div class="gallery__slide"><img src="/img/smoother/use-a-800.webp" srcset="/img/smoother/use-a-400.webp 400w, /img/smoother/use-a-800.webp 800w, /img/smoother/use-a.webp 620w" sizes="(min-width:1400px) 784px, (min-width:990px) calc(100vw - 610px), (min-width:640px) calc(100vw - 80px), calc(100vw - 40px)" width="620" height="620" alt="The gold tip pressed to the lines beside the eye"></div>
-          <div class="gallery__slide"><img src="/img/smoother/g-howto-800.webp" srcset="/img/smoother/g-howto-400.webp 400w, /img/smoother/g-howto-800.webp 800w, /img/smoother/g-howto.webp 1400w" sizes="(min-width:1400px) 784px, (min-width:990px) calc(100vw - 610px), (min-width:640px) calc(100vw - 80px), calc(100vw - 40px)" width="1400" height="1400" alt="How to use in three steps: skin care first, glide the gold tip along each line, pat in and wait a minute before foundation"></div>
-          <div class="gallery__slide"><img src="/img/smoother/g-guarantee-800.webp" srcset="/img/smoother/g-guarantee-400.webp 400w, /img/smoother/g-guarantee-800.webp 800w, /img/smoother/g-guarantee.webp 1400w" sizes="(min-width:1400px) 784px, (min-width:990px) calc(100vw - 610px), (min-width:640px) calc(100vw - 80px), calc(100vw - 40px)" width="1400" height="1400" alt="60 days to change your mind: every cent back and you keep the tube"></div>
-          <div class="gallery__slide"><img src="/img/smoother/use-b-800.webp" srcset="/img/smoother/use-b-400.webp 400w, /img/smoother/use-b-800.webp 800w, /img/smoother/use-b.webp 554w" sizes="(min-width:1400px) 784px, (min-width:990px) calc(100vw - 610px), (min-width:640px) calc(100vw - 80px), calc(100vw - 40px)" width="554" height="554" alt="The gold tip on the lines at the corner of the eye"></div>
+          <div class="gallery__slide"><img loading="lazy" decoding="async" src="/img/smoother/g-pain-800.webp" srcset="/img/smoother/g-pain-400.webp 400w, /img/smoother/g-pain-800.webp 800w, /img/smoother/g-pain.webp 1400w" sizes="(min-width:1400px) 784px, (min-width:990px) calc(100vw - 610px), (min-width:640px) calc(100vw - 80px), calc(100vw - 40px)" width="1400" height="1400" alt="Foundation goes on fine, 1 PM doesn't: it settles into the lines, always beside the eyes and above the lip, and more powder makes it worse"></div>
+          <div class="gallery__slide"><img loading="lazy" decoding="async" src="/img/smoother/g-ingr-800.webp" srcset="/img/smoother/g-ingr-400.webp 400w, /img/smoother/g-ingr-800.webp 800w, /img/smoother/g-ingr.webp 1400w" sizes="(min-width:1400px) 784px, (min-width:990px) calc(100vw - 610px), (min-width:640px) calc(100vw - 80px), calc(100vw - 40px)" width="1400" height="1400" alt="What's in it: silica, sodium hyaluronate, niacinamide, vitamin C, caffeine. Silicone-free"></div>
+          <div class="gallery__slide"><img loading="lazy" decoding="async" src="/img/smoother/use-a.webp" srcset="/img/smoother/use-a-400.webp 400w, /img/smoother/use-a.webp 620w" sizes="(min-width:1400px) 784px, (min-width:990px) calc(100vw - 610px), (min-width:640px) calc(100vw - 80px), calc(100vw - 40px)" width="620" height="620" alt="The gold tip pressed to the lines beside the eye"></div>
+          <div class="gallery__slide"><img loading="lazy" decoding="async" src="/img/smoother/g-howto-800.webp" srcset="/img/smoother/g-howto-400.webp 400w, /img/smoother/g-howto-800.webp 800w, /img/smoother/g-howto.webp 1400w" sizes="(min-width:1400px) 784px, (min-width:990px) calc(100vw - 610px), (min-width:640px) calc(100vw - 80px), calc(100vw - 40px)" width="1400" height="1400" alt="How to use in three steps: skin care first, glide the gold tip along each line, pat in and wait a minute before foundation"></div>
+          <div class="gallery__slide"><img loading="lazy" decoding="async" src="/img/smoother/g-guarantee-800.webp" srcset="/img/smoother/g-guarantee-400.webp 400w, /img/smoother/g-guarantee-800.webp 800w, /img/smoother/g-guarantee.webp 1400w" sizes="(min-width:1400px) 784px, (min-width:990px) calc(100vw - 610px), (min-width:640px) calc(100vw - 80px), calc(100vw - 40px)" width="1400" height="1400" alt="60 days to change your mind: every cent back and you keep the tube"></div>
+          <div class="gallery__slide"><img loading="lazy" decoding="async" src="/img/smoother/use-b.webp" srcset="/img/smoother/use-b-400.webp 400w, /img/smoother/use-b.webp 554w" sizes="(min-width:1400px) 784px, (min-width:990px) calc(100vw - 610px), (min-width:640px) calc(100vw - 80px), calc(100vw - 40px)" width="554" height="554" alt="The gold tip on the lines at the corner of the eye"></div>
         </div>
         <button class="gallery__arrow gallery__arrow--prev" type="button" aria-label="Previous image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
         <button class="gallery__arrow gallery__arrow--next" type="button" aria-label="Next image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
@@ -345,7 +346,7 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
       <div class="gallery__thumbs">
         <button class="gallery__thumb is-active" type="button" aria-label="Show image 1, tube and box"><img src="/img/smoother/pack-400.webp" alt="" width="400" height="400" loading="lazy"></button>
         <button class="gallery__thumb" type="button" aria-label="Show image 2, the problem"><img src="/img/smoother/g-pain-400.webp" alt="" width="400" height="400" loading="lazy"></button>
-        <button class="gallery__thumb" type="button" aria-label="Show image 3, what is in it"><img src="/img/smoother/g-inside-400.webp" alt="" width="400" height="400" loading="lazy"></button>
+        <button class="gallery__thumb" type="button" aria-label="Show image 3, what is in it"><img src="/img/smoother/g-ingr-400.webp" alt="" width="400" height="400" loading="lazy"></button>
         <button class="gallery__thumb" type="button" aria-label="Show image 4, in use"><img src="/img/smoother/use-a-400.webp" alt="" width="400" height="400" loading="lazy"></button>
         <button class="gallery__thumb" type="button" aria-label="Show image 5, how to use"><img src="/img/smoother/g-howto-400.webp" alt="" width="400" height="400" loading="lazy"></button>
         <button class="gallery__thumb" type="button" aria-label="Show image 6, the guarantee"><img src="/img/smoother/g-guarantee-400.webp" alt="" width="400" height="400" loading="lazy"></button>
@@ -370,8 +371,6 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
       <h1 class="product__title">The Line Smoother</h1>
       <p class="product__tagline" id="tagline" hidden></p>
       <p class="product__job">Fills the look of <b>fine lines before foundation</b> — beside the eyes, above the lip.</p>
-
-      <ul class="sb-ticks"><li>Gold roller tip — clean fingers</li><li>Under or over makeup</li><li>Alcohol- and fragrance-free</li><li>Free tracked shipping</li></ul>
 
       <div class="price-row">
         <span class="price-row__now" id="bb-now">$69.98</span>
@@ -402,6 +401,8 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
       <button class="btn btn--accent btn--full btn--lg" data-atc-anchor onclick="goToCheckout()" id="cta">Add 3 tubes — $69.98</button>
       <p class="err" id="err" role="status"></p>
 
+      <ul class="sb-ticks"><li>Gold roller tip — clean fingers</li><li>Under or over makeup</li><li>Silicone-free — nothing to pill</li><li>Free tracked shipping</li></ul>
+
       <aside class="atc-quote">
         <p>“The applicator is my favorite part. It feels so soothing on my skin …”</p>
         <a href="#reviews">Denise, 54 · Verified buyer</a>
@@ -428,7 +429,7 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
       </div>
 
       <div class="qa">
-        <details><summary>Can I put makeup over it?</summary><p>Yes, that's the point. Glide, pat, wait a minute, then foundation as normal.</p></details>
+        <details><summary>Will it pill under foundation?</summary><p>Not with a thin layer and a minute before foundation. One glide per line is enough.</p></details>
         <details><summary>Where does it go?</summary><p>Crow's feet, under the eyes, above the lip, forehead, between the brows — anywhere foundation settles into a line.</p></details>
         <details><summary>How long does a tube last?</summary><p>Around two months of daily use. It only goes on the lines, not the whole face.</p></details>
       </div>
@@ -436,7 +437,7 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
       <ul class="spec-list">
         <li><b>What it's for</b><span>The look of fine lines under makeup</span></li>
         <li><b>In the box</b><span id="bb-box">Three 15g tubes</span></li>
-        <li><b>Formula</b><span>Glycerin, panthenol, arginine · alcohol- and fragrance-free</span></li>
+        <li><b>Formula</b><span>Silica, sodium hyaluronate, niacinamide, vitamin C, caffeine · silicone-free</span></li>
         <li><b>Where</b><span>Beside the eyes, under the eyes, above the lip, forehead</span></li>
         <li><b>When</b><span>After moisturiser, before foundation — or over makeup to touch up</span></li>
         <li><b>Not for</b><span>Inside the eye, or broken skin</span></li>
@@ -500,13 +501,15 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
 </section>
 
 <section class="section section--soft">
-  <div class="section-head reveal"><h2>Three Ingredients. <em>A Reason For Each.</em></h2></div>
+  <div class="section-head reveal"><h2>Five Ingredients. <em>A Reason For Each.</em></h2></div>
   <div class="sb-ings">
-    <div class="sb-ing reveal"><span class="sb-ing__icon">01</span><h3>Glycerin</h3><b>Holds water in the top layer of skin</b></div>
-    <div class="sb-ing reveal"><span class="sb-ing__icon">02</span><h3>Panthenol</h3><b>Pro-vitamin B5. Softens and conditions</b></div>
-    <div class="sb-ing reveal"><span class="sb-ing__icon">03</span><h3>Arginine</h3><b>An amino acid; skin feels smooth under makeup</b></div>
+    <div class="sb-ing reveal"><span class="sb-ing__icon">01</span><h3>Silica</h3><b>Sits in the line. Soft-focus finish</b></div>
+    <div class="sb-ing reveal"><span class="sb-ing__icon">02</span><h3>Sodium hyaluronate</h3><b>A light hyaluronic acid; plumps the look of the line</b></div>
+    <div class="sb-ing reveal"><span class="sb-ing__icon">03</span><h3>Niacinamide</h3><b>Evens the look of texture, so foundation sits smooth</b></div>
+    <div class="sb-ing reveal"><span class="sb-ing__icon">04</span><h3>Vitamin C</h3><b>Brightens the look of the skin around the line</b></div>
+    <div class="sb-ing reveal"><span class="sb-ing__icon">05</span><h3>Caffeine</h3><b>Wakes up the look of the eye area</b></div>
   </div>
-  <p class="sb-ings-note">Alcohol-free · fragrance-free · 15g</p>
+  <p class="sb-ings-note">Silicone-free · 15g</p>
 </section>
 
 <section class="section section--tight">
@@ -624,6 +627,9 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
       <details open><summary>Do I put it on before or after makeup?</summary><div class="accordion__body"><p>Before, as a rule: after moisturiser, before foundation. It also works as a touch-up over makeup during the day. Glide, then pat with a fingertip.</p></div></details>
       <details><summary>Where does it go?</summary><div class="accordion__body"><p>Any fine line where foundation settles: crow's feet, under the eyes, the lines above the lip, forehead lines, between the brows. Keep it out of the eye itself.</p></div></details>
       <details><summary>Is it like Botox?</summary><div class="accordion__body"><p>No. It is makeup prep, not a treatment. It fills the look of the line while it is on, and washes off at night like the rest of your makeup.</p></div></details>
+      <details><summary>I've tried primers. Why is this different?</summary><div class="accordion__body"><p>A primer goes over the whole face. This goes in the line only, one glide each, so foundation has nothing to sink into.</p></div></details>
+      <details><summary>Is it a plumper?</summary><div class="accordion__body"><p>No. It fills the look of the line and sits flat. Nothing swells, nothing tingles.</p></div></details>
+      <details><summary>Does it work on deep lines?</summary><div class="accordion__body"><p>It softens the look of them. Fine lines are where it disappears.</p></div></details>
       <details><summary>Will it pill under foundation?</summary><div class="accordion__body"><p>Not if you use a thin layer and give it a minute before foundation. Too much product is what pills. One glide per line is enough.</p></div></details>
       <details><summary>How long does a tube last?</summary><div class="accordion__body"><p>15g, and you only use it on the lines, not the whole face. Daily use on the eyes and lip area runs around two months.</p></div></details>
       <details><summary>When will it arrive?</summary><div class="accordion__body"><p>Free and tracked. Dispatched in 1 to 2 business days, delivered 7 to 13 days after that. The real dates are above the button, counted from today.</p></div></details>
@@ -783,6 +789,13 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
   }
 
   paintPack();
+
+  /* seal only on the packshot: it covers the headlines on the text slides */
+  (function(){
+    var g = document.getElementById('galleryMain'), seal = document.querySelector('.gallery__seal');
+    if (!g || !seal) return;
+    g.addEventListener('scroll', function(){ seal.classList.toggle('is-off', g.scrollLeft > g.clientWidth * 0.3); }, { passive: true });
+  })();
 
   /* without / with toggle */
   (function(){
