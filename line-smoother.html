@@ -166,22 +166,70 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "Do I put it on before or after makeup?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Before, as a rule: after moisturiser, before foundation. It also works as a touch-up over makeup during the day. Glide, then pat with a fingertip." } },
-    { "@type": "Question", "name": "Where does it go?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Any fine line where foundation settles: crow's feet, under the eyes, the lines above the lip, forehead lines, between the brows. Keep it out of the eye itself." } },
-    { "@type": "Question", "name": "Is it like Botox?",
-      "acceptedAnswer": { "@type": "Answer", "text": "No. It is makeup prep, not a treatment. It fills the look of the line while it is on, and washes off at night like the rest of your makeup." } },
-    { "@type": "Question", "name": "Will it pill under foundation?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Not if you use a thin layer and give it a minute before foundation. Too much product is what pills. One glide per line is enough." } },
-    { "@type": "Question", "name": "How long does a tube last?",
-      "acceptedAnswer": { "@type": "Answer", "text": "15g, and you only use it on the lines, not the whole face. Daily use on the eyes and lip area runs around two months." } },
-    { "@type": "Question", "name": "When will it arrive?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Free and tracked. Dispatched in 1 to 2 business days, delivered 7 to 13 days after that. The real dates are above the button, counted from today." } },
-    { "@type": "Question", "name": "What if it isn't for me?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Sixty days from the day it arrives. Every cent back and you keep the tube — no returns to mail. Email Lennoxsupport@gmail.com." } },
-    { "@type": "Question", "name": "What will the box look like?",
-      "acceptedAnswer": { "@type": "Answer", "text": "A cream box printed Line Smoother, one parcel, tracked. The Lennox name is not on the box." } }
+    {
+      "@type": "Question",
+      "name": "Do I put it on before or after makeup?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Before, as a rule: after moisturiser, before foundation. It also works as a touch-up over makeup during the day. Glide, then pat with a fingertip."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it like Botox?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It is makeup prep, not a treatment. It fills the look of the line while it is on, and washes off at night like the rest of your makeup."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "I've tried primers. Why is this different?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A primer goes over the whole face. This goes in the line only, one glide each, so foundation has nothing to sink into."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it a plumper?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It fills the look of the line and sits flat. Nothing swells, nothing tingles."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it work on deep lines?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It softens the look of them. Fine lines are where it disappears."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will it pill under foundation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not if you use a thin layer and give it a minute before foundation. Too much product is what pills. One glide per line is enough."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When will it arrive?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Free and tracked. Dispatched in 1 to 2 business days, delivered 7 to 13 days after that."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if it isn't for me?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sixty days from the day it arrives. Every cent back and you keep the tube — no returns to mail. Email Lennoxsupport@gmail.com."
+      }
+    }
   ]
 }
 </script>
@@ -285,6 +333,23 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
   @media(min-width:640px){.ls-score{grid-template-columns:180px 1fr;padding:1.6rem 2rem}}
   .rev-car__dot, .gallery__dot{position:relative}
   .rev-car__dot::after{background:#9c948a}
+  /* before / after slider (real, unedited photos only: img/smoother/ba-before.webp + ba-after.webp, same size) */
+  .ls-ba{position:relative;max-width:560px;margin:0 auto;border-radius:18px;overflow:hidden;aspect-ratio:4/5;background:#eee;touch-action:pan-y}
+  .ls-ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+  .ls-ba__top{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}
+  .ls-ba__line{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;margin-left:-1px;background:#fff;pointer-events:none}
+  .ls-ba__line::after{content:"↔";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:#fff;color:var(--ink);display:flex;align-items:center;justify-content:center;font-size:1.2rem;box-shadow:0 2px 10px rgba(0,0,0,.2)}
+  .ls-ba__tag{position:absolute;top:12px;padding:.3rem .65rem;border-radius:99px;background:rgba(30,25,20,.75);color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;pointer-events:none}
+  .ls-ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+  /* price check (Auna's Botox chart; our numbers, sourced) */
+  .ls-price{max-width:620px;width:calc(100% - 2 * var(--gutter,20px));margin:0 auto;padding:1.3rem 1.2rem;box-sizing:border-box}
+  .ls-price__row{margin:0 0 1.1rem}
+  .ls-price__row div{display:flex;justify-content:space-between;gap:1rem;font-size:.95rem;margin-bottom:.4rem}
+  .ls-price__row b{font-family:var(--sb-cond);font-size:1.25rem}
+  .ls-price__row i{display:block;height:14px;border-radius:99px;background:var(--c);width:var(--w);min-width:10px}
+  .ls-price__ticks{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.1rem;margin:1.2rem 0 .2rem;padding:0;list-style:none;font-weight:700;font-size:.92rem}
+  .ls-price__ticks li::before{content:"✓ ";color:var(--accent-dark)}
+  .ls-price__fine{max-width:620px;margin:.8rem auto 0;padding:0 var(--gutter);font-size:.78rem;line-height:1.5;opacity:.7;text-align:center}
 </style>
 </head>
 <body>
@@ -377,6 +442,8 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
         <span class="price-row__note" id="bb-note">Three tubes · <b>$23.33 each</b> · free US shipping</span>
       </div>
 
+      <ul class="sb-ticks"><li>Gold roller tip — clean fingers</li><li>Under or over makeup</li><li>Silicone-free — nothing to pill</li></ul>
+
       <!-- Auna's ladder (buy 2 get 1 is their default and ours). Struck figures are the same
            tubes at the single price — a real comparison, not an invented "regular price". -->
       <div class="packs" role="radiogroup" aria-label="How many tubes">
@@ -401,31 +468,9 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
       <button class="btn btn--accent btn--full btn--lg" data-atc-anchor onclick="goToCheckout()" id="cta">Add 3 tubes — $69.98</button>
       <p class="err" id="err" role="status"></p>
 
-      <ul class="sb-ticks"><li>Gold roller tip — clean fingers</li><li>Under or over makeup</li><li>Silicone-free — nothing to pill</li><li>Free tracked shipping</li></ul>
-
-      <aside class="atc-quote">
-        <p>“The applicator is my favorite part. It feels so soothing on my skin …”</p>
-        <a href="#reviews">Denise, 54 · Verified buyer</a>
-      </aside>
-
       <div class="atc-guarantee">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
         <p><b>60 days to change your mind.</b> If it isn't for you, every cent back and you keep the tube — no returns to mail.</p>
-      </div>
-
-      <div class="checkpoints">
-        <div class="checkpoints__step">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1.6"/><circle cx="18" cy="20" r="1.6"/><path d="M6 6L5 3H2"/></svg>
-          <span class="checkpoints__top" data-checkpoint data-min="0" data-max="0">Today</span><span class="checkpoints__bottom">Ordered</span>
-        </div>
-        <div class="checkpoints__step">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h13v10H1zM14 9h4l3 3v4h-7z"/><circle cx="5.5" cy="18.5" r="1.8"/><circle cx="17.5" cy="18.5" r="1.8"/></svg>
-          <span class="checkpoints__top" data-checkpoint data-biz data-min="1" data-max="2">—</span><span class="checkpoints__bottom">Dispatched</span>
-        </div>
-        <div class="checkpoints__step">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h16v11H4zM4 9l2-5h12l2 5M12 4v16"/></svg>
-          <span class="checkpoints__top" data-checkpoint data-min="8" data-max="15">—</span><span class="checkpoints__bottom">Delivered</span>
-        </div>
       </div>
 
       <div class="qa">
@@ -434,143 +479,10 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
         <details><summary>How long does a tube last?</summary><p>Around two months of daily use. It only goes on the lines, not the whole face.</p></details>
       </div>
 
-      <ul class="spec-list">
-        <li><b>What it's for</b><span>The look of fine lines under makeup</span></li>
-        <li><b>In the box</b><span id="bb-box">Three 15g tubes</span></li>
-        <li><b>Formula</b><span>Silica, sodium hyaluronate, niacinamide, vitamin C, caffeine · silicone-free</span></li>
-        <li><b>Where</b><span>Beside the eyes, under the eyes, above the lip, forehead</span></li>
-        <li><b>When</b><span>After moisturiser, before foundation — or over makeup to touch up</span></li>
-        <li><b>Not for</b><span>Inside the eye, or broken skin</span></li>
-      </ul>
-
-      <div class="sb-why">
-        <h2>Why Buy From <span>Lennox</span></h2>
-        <div class="sb-why__tiles">
-          <div class="sb-why__tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h13v10H1zM14 9h4l3 3v4h-7z"/><circle cx="5.5" cy="18.5" r="1.8"/><circle cx="17.5" cy="18.5" r="1.8"/></svg><b>Free US<br>shipping</b></div>
-          <div class="sb-why__tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><b>60-day<br>guarantee</b></div>
-          <div class="sb-why__tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/></svg><b>Tracked<br>delivery</b></div>
-          <div class="sb-why__tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><b>A real<br>person</b></div>
-        </div>
-        <div class="sb-why__foot"><span>No subscription</span><span>Secure checkout</span></div>
-      </div>
     </div>
   </div>
 </div>
 
-<!-- ========== Auna's "watch it go on", in our slab ========== -->
-<section class="section">
-  <div class="page-width">
-    <div class="ls-split sb-slab reveal">
-      <img src="/img/smoother/life-5.webp" alt="Gliding the gold tip along the lines beside the eye" width="600" height="750" loading="lazy" decoding="async">
-      <div class="ls-split__t">
-        <div class="kicker">The step before makeup</div>
-        <h2>Lines Look Softer <em>As It Goes On.</em></h2>
-        <p>A thin, skin-tone gel fills the look of the line, so foundation sits on top instead of sinking in.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ========== Auna's "it's not your skin aging" toggle. Bars, not photos: no before/after. ========== -->
-<section class="section sb-dark sb-curve-top sb-curve-bottom">
-  <div class="ls-day">
-    <div>
-      <div class="section-head reveal"><h2>It's Not Your Skin. <em>It's Your Foundation.</em></h2><p>By lunch, it settles into the lines.</p></div>
-      <div class="ls-tog" role="tablist" aria-label="Compare" style="margin-top:1.1rem">
-        <button type="button" role="tab" aria-selected="true" class="is-on" data-day="off">Without</button>
-        <button type="button" role="tab" aria-selected="false" data-day="on">With the Smoother</button>
-      </div>
-    </div>
-    <div class="ls-times" aria-live="polite">
-      <div class="ls-time"><small>8 AM</small><b data-off="Smooth" data-on="Smooth">Smooth</b><i style="--w:100%;--c:#1f7a3f"></i></div>
-      <div class="ls-time"><small>1 PM</small><b data-off="Settling" data-on="Smooth">Settling</b><i style="--w:55%;--c:#c99a2e"></i></div>
-      <div class="ls-time"><small>6 PM</small><b data-off="Creasing" data-on="Smooth">Creasing</b><i style="--w:22%;--c:#b3412f"></i></div>
-    </div>
-  </div>
-</section>
-
-<!-- ========== where it goes (roll-on's "four places", with Auna's photo cards) ========== -->
-<section class="section">
-  <div class="section-head reveal"><h2>Anywhere Makeup <em>Creases.</em></h2></div>
-  <div class="ls-where">
-    <figure class="reveal"><img src="/img/smoother/life-1.webp" alt="Gold tip at the corner of the eye" width="600" height="750" loading="lazy" decoding="async"><figcaption>Crow's feet</figcaption></figure>
-    <figure class="reveal"><img src="/img/smoother/life-6.webp" alt="Gold tip on the lines beside the eye" width="600" height="750" loading="lazy" decoding="async"><figcaption>Beside the eyes</figcaption></figure>
-    <figure class="reveal"><img src="/img/smoother/life-7.webp" alt="Gold tip under the outer corner of the eye" width="600" height="750" loading="lazy" decoding="async"><figcaption>Under the eyes</figcaption></figure>
-    <figure class="reveal"><img src="/img/smoother/life-4.webp" alt="Gold tip on the cheek beside the eye" width="600" height="750" loading="lazy" decoding="async"><figcaption>Smile lines</figcaption></figure>
-  </div>
-</section>
-
-<section class="section section--soft">
-  <div class="section-head reveal"><h2>Five Ingredients. <em>A Reason For Each.</em></h2></div>
-  <div class="sb-ings">
-    <div class="sb-ing reveal"><span class="sb-ing__icon">01</span><h3>Silica</h3><b>Sits in the line. Soft-focus finish</b></div>
-    <div class="sb-ing reveal"><span class="sb-ing__icon">02</span><h3>Sodium hyaluronate</h3><b>A light hyaluronic acid; plumps the look of the line</b></div>
-    <div class="sb-ing reveal"><span class="sb-ing__icon">03</span><h3>Niacinamide</h3><b>Evens the look of texture, so foundation sits smooth</b></div>
-    <div class="sb-ing reveal"><span class="sb-ing__icon">04</span><h3>Vitamin C</h3><b>Brightens the look of the skin around the line</b></div>
-    <div class="sb-ing reveal"><span class="sb-ing__icon">05</span><h3>Caffeine</h3><b>Wakes up the look of the eye area</b></div>
-  </div>
-  <p class="sb-ings-note">Silicone-free · 15g</p>
-</section>
-
-<section class="section section--tight">
-  <div class="page-width">
-    <div class="section-head"><div class="kicker">How to use</div><h2>Three Steps, <em>One Minute.</em></h2></div>
-    <div class="howto">
-      <figure><img src="/img/smoother/pack-400.webp" alt="The tube and its box" width="400" height="400" loading="lazy" decoding="async"><figcaption><b>1.</b> Skin care first. Let it sink in.</figcaption></figure>
-      <figure><img src="/img/smoother/life-2.webp" alt="Gliding the gold tip along a line" width="600" height="750" loading="lazy" decoding="async"><figcaption><b>2.</b> Glide the gold tip along each line.</figcaption></figure>
-      <figure><img src="/img/smoother/life-8.webp" alt="Pressing it in beside the eye" width="600" height="750" loading="lazy" decoding="async"><figcaption><b>3.</b> Pat in, wait a minute, then foundation.</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section class="section section--soft">
-  <div class="section-head reveal"><div class="kicker">Compare</div><h2>Not Another <em>All-Over Primer.</em></h2></div>
-  <div class="sb-compare reveal" role="table" aria-label="The Line Smoother compared with an all-over primer">
-    <div class="sb-compare__row sb-compare__head" role="row"><span role="columnheader"></span><span role="columnheader" class="is-us">Line Smoother</span><span role="columnheader">All-over primer</span></div>
-    <div class="sb-compare__row" role="row"><span role="rowheader">Goes only where the lines are</span><i class="y is-us" role="cell" aria-label="yes">✓</i><i class="n" role="cell" aria-label="no">✕</i></div>
-    <div class="sb-compare__row" role="row"><span role="rowheader">Roller tip, no fingers in a jar</span><i class="y is-us" role="cell" aria-label="yes">✓</i><i class="n" role="cell" aria-label="no">✕</i></div>
-    <div class="sb-compare__row" role="row"><span role="rowheader">Touch up over makeup</span><i class="y is-us" role="cell" aria-label="yes">✓</i><i class="n" role="cell" aria-label="no">✕</i></div>
-    <div class="sb-compare__row" role="row"><span role="rowheader">Fits in a makeup bag</span><i class="y is-us" role="cell" aria-label="yes">✓</i><i class="y" role="cell" aria-label="yes">✓</i></div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="page-width">
-    <div class="section-head reveal"><h2>Pairs Well <em>With These.</em></h2></div>
-    <div class="product-grid">
-      <a class="product-card reveal" href="/lash-kit">
-        <div class="product-card__media"><img src="/img/lash/card.webp" alt="The Lash Kit" width="600" height="600" loading="lazy" decoding="async"></div>
-        <div class="product-card__body">
-          <span class="product-card__stars"><i aria-hidden="true">★★★★★</i>4.6 · 828 ratings</span>
-          <h3 class="product-card__title">The Lash Kit</h3>
-          <p class="product-card__desc">Lash clusters you apply at home</p>
-          <p class="product-card__price">$24.99</p>
-          <span class="product-card__cta">Shop now</span>
-        </div>
-      </a>
-      <a class="product-card reveal" href="/roll-on">
-        <div class="product-card__media"><img src="/img/rollon/card-600.webp" alt="The Smoothing Roll-On" width="600" height="600" loading="lazy" decoding="async"></div>
-        <div class="product-card__body">
-          <span class="product-card__stars"><i aria-hidden="true">★★★★★</i>4.6 · 16 ratings</span>
-          <h3 class="product-card__title">The Smoothing Roll-On</h3>
-          <p class="product-card__desc">For the look of bumps after shaving</p>
-          <p class="product-card__price">From $34.99</p>
-          <span class="product-card__cta">Shop now</span>
-        </div>
-      </a>
-      <a class="product-card reveal" href="/silk-serum">
-        <div class="product-card__media"><img src="/img/silk/silk-07.webp" alt="The Silk Serum" width="1065" height="1065" loading="lazy" decoding="async"></div>
-        <div class="product-card__body">
-          <span class="product-card__stars"><i aria-hidden="true">★★★★★</i>4.7 · 22 ratings</span>
-          <h3 class="product-card__title">The Silk Serum</h3>
-          <p class="product-card__desc">Smooths flyaways and kills static</p>
-          <p class="product-card__price">From $24.99</p>
-          <span class="product-card__cta">Shop now</span>
-        </div>
-      </a>
-    </div>
-  </div>
-</section>
 
 <!-- ========== reviews ==========
      Aggregate: the real ratings on the supply-side listing for this tube (3256811506370321,
@@ -615,26 +527,111 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
   </div>
 </section>
 
-<div class="page-width content-width mid-cta">
-  <button class="btn btn--accent btn--full btn--lg" onclick="goToCheckout()" id="cta3">Add 3 tubes — $69.98</button>
-  <p id="cta3-sub">$23.33 a tube · free US shipping · 60 days, keep the tube</p>
-</div>
+<!-- ========== Auna's "watch it go on", in our slab ========== -->
+<section class="section">
+  <div class="page-width">
+    <div class="ls-split sb-slab reveal">
+      <img src="/img/smoother/life-5.webp" alt="Gliding the gold tip along the lines beside the eye" width="600" height="750" loading="lazy" decoding="async">
+      <div class="ls-split__t">
+        <div class="kicker">The step before makeup</div>
+        <h2>Lines Look Softer <em>As It Goes On.</em></h2>
+        <p>A thin, skin-tone gel fills the look of the line, so foundation sits on top instead of sinking in.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Auna's "it's not your skin aging" toggle. Bars, not photos: no before/after. ========== -->
+<section class="section sb-dark sb-curve-top sb-curve-bottom">
+  <div class="ls-day">
+    <div>
+      <div class="section-head reveal"><h2>It's Not Your Skin. <em>It's Your Foundation.</em></h2><p>By lunch, it settles into the lines.</p></div>
+      <div class="ls-tog" role="tablist" aria-label="Compare" style="margin-top:1.1rem">
+        <button type="button" role="tab" aria-selected="true" class="is-on" data-day="off">Without</button>
+        <button type="button" role="tab" aria-selected="false" data-day="on">With the Smoother</button>
+      </div>
+    </div>
+    <div class="ls-times" aria-live="polite">
+      <div class="ls-time"><small>8 AM</small><b data-off="Smooth" data-on="Smooth">Smooth</b><i style="--w:100%;--c:#1f7a3f"></i></div>
+      <div class="ls-time"><small>1 PM</small><b data-off="Settling" data-on="Smooth">Settling</b><i style="--w:55%;--c:#c99a2e"></i></div>
+      <div class="ls-time"><small>6 PM</small><b data-off="Creasing" data-on="Smooth">Creasing</b><i style="--w:22%;--c:#b3412f"></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== before / after (Auna's "see the difference"). REAL photos only, same face, same light,
+     same foundation, unedited. Hidden until both files exist. Never AI, never a supplier or competitor photo. ========== -->
+<section class="section" id="ba" hidden>
+  <div class="section-head reveal"><h2>See The Difference <em>For Yourself.</em></h2><p>Same face, same foundation, minutes apart. Unedited.</p></div>
+  <div class="page-width">
+    <div class="ls-ba">
+      <img src="/img/smoother/ba-after.webp" alt="After: foundation over The Line Smoother" loading="lazy" decoding="async">
+      <div class="ls-ba__top"><img src="/img/smoother/ba-before.webp" alt="Before: foundation on its own" loading="lazy" decoding="async"></div>
+      <span class="ls-ba__tag" style="left:12px">Before</span><span class="ls-ba__tag" style="right:12px">After</span>
+      <span class="ls-ba__line"></span>
+      <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after">
+    </div>
+  </div>
+</section>
+
+<!-- ========== price check (Auna's Botox chart). $435 = ASPS 2023 average neuromodulator fee,
+     plasticsurgery.org cosmetic-procedures-average-cost-2023.pdf. Bars on a $0-$600 scale.
+     Not an equivalence claim: the fine print says what each one is. ========== -->
+<section class="section section--soft">
+  <div class="section-head reveal"><div class="kicker">Price check</div><h2>Less Than A Tenth <em>Of One Botox Visit.</em></h2></div>
+  <div class="ls-price sb-slab reveal">
+    <div class="ls-price__row"><div><span>Botox, one treatment*</span><b>$435</b></div><i style="--w:72.5%;--c:#b3412f"></i></div>
+    <div class="ls-price__row"><div><span>The Line Smoother, one tube</span><b>$23.33</b></div><i style="--w:3.9%;--c:#1f7a3f"></i></div>
+    <ul class="ls-price__ticks"><li>No needles</li><li>No appointment</li><li>Washes off tonight</li></ul>
+  </div>
+  <p class="ls-price__fine">*Average neuromodulator fee, American Society of Plastic Surgeons, 2023. Botox is a medical treatment. The Line Smoother is makeup: it changes how lines look while it's on.</p>
+</section>
+
+<section class="section section--tight">
+  <div class="page-width">
+    <div class="section-head"><div class="kicker">How to use</div><h2>Three Steps, <em>One Minute.</em></h2></div>
+    <div class="howto">
+      <figure><img src="/img/smoother/pack-400.webp" alt="The tube and its box" width="400" height="400" loading="lazy" decoding="async"><figcaption><b>1.</b> Skin care first. Let it sink in.</figcaption></figure>
+      <figure><img src="/img/smoother/life-2.webp" alt="Gliding the gold tip along a line" width="600" height="750" loading="lazy" decoding="async"><figcaption><b>2.</b> Glide the gold tip along each line.</figcaption></figure>
+      <figure><img src="/img/smoother/life-8.webp" alt="Pressing it in beside the eye" width="600" height="750" loading="lazy" decoding="async"><figcaption><b>3.</b> Pat in, wait a minute, then foundation.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft">
+  <div class="section-head reveal"><h2>Five Ingredients. <em>A Reason For Each.</em></h2></div>
+  <div class="sb-ings">
+    <div class="sb-ing reveal"><span class="sb-ing__icon">01</span><h3>Silica</h3><b>Sits in the line. Soft-focus finish</b></div>
+    <div class="sb-ing reveal"><span class="sb-ing__icon">02</span><h3>Sodium hyaluronate</h3><b>A light hyaluronic acid; plumps the look of the line</b></div>
+    <div class="sb-ing reveal"><span class="sb-ing__icon">03</span><h3>Niacinamide</h3><b>Evens the look of texture, so foundation sits smooth</b></div>
+    <div class="sb-ing reveal"><span class="sb-ing__icon">04</span><h3>Vitamin C</h3><b>Brightens the look of the skin around the line</b></div>
+    <div class="sb-ing reveal"><span class="sb-ing__icon">05</span><h3>Caffeine</h3><b>Wakes up the look of the eye area</b></div>
+  </div>
+  <p class="sb-ings-note">Silicone-free · 15g</p>
+</section>
+
+<!-- ========== guarantee + second button (Auna's guarantee band, our 60-day terms) ========== -->
+<section class="section section--tight">
+  <div class="section-head reveal"><div class="kicker">60-day money-back guarantee</div><h2>Still Settles Into Your Lines? <em>Every Cent Back.</em></h2><p>Sixty days from the day it arrives, and you keep the tube.</p></div>
+  <div class="page-width content-width mid-cta">
+    <button class="btn btn--accent btn--full btn--lg" onclick="goToCheckout()" id="cta3">Add 3 tubes — $69.98</button>
+    <p id="cta3-sub">$23.33 a tube · free US shipping · 60 days, keep the tube</p>
+  </div>
+
+</section>
 
 <section class="section section--soft">
   <div class="page-width">
     <div class="section-head"><h2>Questions People Ask <em>Before They Buy.</em></h2></div>
     <div class="sb-faq">
       <details open><summary>Do I put it on before or after makeup?</summary><div class="accordion__body"><p>Before, as a rule: after moisturiser, before foundation. It also works as a touch-up over makeup during the day. Glide, then pat with a fingertip.</p></div></details>
-      <details><summary>Where does it go?</summary><div class="accordion__body"><p>Any fine line where foundation settles: crow's feet, under the eyes, the lines above the lip, forehead lines, between the brows. Keep it out of the eye itself.</p></div></details>
       <details><summary>Is it like Botox?</summary><div class="accordion__body"><p>No. It is makeup prep, not a treatment. It fills the look of the line while it is on, and washes off at night like the rest of your makeup.</p></div></details>
       <details><summary>I've tried primers. Why is this different?</summary><div class="accordion__body"><p>A primer goes over the whole face. This goes in the line only, one glide each, so foundation has nothing to sink into.</p></div></details>
       <details><summary>Is it a plumper?</summary><div class="accordion__body"><p>No. It fills the look of the line and sits flat. Nothing swells, nothing tingles.</p></div></details>
       <details><summary>Does it work on deep lines?</summary><div class="accordion__body"><p>It softens the look of them. Fine lines are where it disappears.</p></div></details>
       <details><summary>Will it pill under foundation?</summary><div class="accordion__body"><p>Not if you use a thin layer and give it a minute before foundation. Too much product is what pills. One glide per line is enough.</p></div></details>
-      <details><summary>How long does a tube last?</summary><div class="accordion__body"><p>15g, and you only use it on the lines, not the whole face. Daily use on the eyes and lip area runs around two months.</p></div></details>
-      <details><summary>When will it arrive?</summary><div class="accordion__body"><p>Free and tracked. Dispatched in 1 to 2 business days, delivered 7 to 13 days after that. The real dates are above the button, counted from today.</p></div></details>
+      <details><summary>When will it arrive?</summary><div class="accordion__body"><p>Free and tracked. Dispatched in 1 to 2 business days, delivered 7 to 13 days after that.</p></div></details>
       <details><summary>What if it isn't for me?</summary><div class="accordion__body"><p>Sixty days from the day it arrives. Every cent back and you keep the tube — no returns to mail. Email <a href="mailto:Lennoxsupport@gmail.com">Lennoxsupport@gmail.com</a>.</p></div></details>
-      <details><summary>What will the box look like?</summary><div class="accordion__body"><p>A cream box printed Line Smoother, one parcel, tracked. The Lennox name is not on the box.</p></div></details>
     </div>
   </div>
 </section>
@@ -733,7 +730,6 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
     document.getElementById('bb-sub').textContent = pack + ' ' + noun(pack) + (pack > 1 ? ' · $' + per + ' each' : '');
     document.getElementById('bb-now').textContent = '$' + p;
     document.getElementById('bb-note').innerHTML = WORD[pack] + ' ' + noun(pack) + (pack > 1 ? ' · <b>$' + per + ' each</b>' : '') + ' · free US shipping';
-    document.getElementById('bb-box').textContent = WORD[pack] + ' 15g ' + noun(pack);
     document.getElementById('cta3-sub').textContent = '$' + per + ' a tube · free US shipping · 60 days, keep the tube';
   }
 
@@ -795,6 +791,16 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
     var g = document.getElementById('galleryMain'), seal = document.querySelector('.gallery__seal');
     if (!g || !seal) return;
     g.addEventListener('scroll', function(){ seal.classList.toggle('is-off', g.scrollLeft > g.clientWidth * 0.3); }, { passive: true });
+  })();
+
+  /* before / after: shows only once both real photos load */
+  (function(){
+    var sec = document.getElementById('ba'); if (!sec) return;
+    var imgs = sec.querySelectorAll('img'), ok = 0, box = sec.querySelector('.ls-ba'), r = sec.querySelector('input');
+    Array.prototype.forEach.call(imgs, function(im){
+      var t = new Image(); t.onload = function(){ if (++ok === imgs.length) sec.hidden = false; }; t.src = im.getAttribute('src');
+    });
+    r.addEventListener('input', function(){ box.style.setProperty('--x', r.value + '%'); });
   })();
 
   /* without / with toggle */

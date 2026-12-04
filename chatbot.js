@@ -218,7 +218,7 @@
     T.ls_where = "Crow's feet, under the eyes, above the lip, forehead lines, between the brows - anywhere foundation settles into a line.\n\nKeep it out of the eye itself, and off broken skin.";
     T.refund = "Sixty days from the day it lands. Every cent back and you keep the tube - nothing to post, no form.\n\nEmail " + EMAIL_LINK + ".";
     T.guarantee = T.refund;
-    T.ship = "Free US shipping, tracked. Dispatched in 1-2 business days, delivered 7-13 days after that.\n\nThe real dates are printed on the page, counted from today.";
+    T.ship = "Free US shipping, tracked. Dispatched in 1-2 business days, delivered 7-13 days after that.";
     T.shipping = T.ship;
     T.parcel = T.box;
     T.buy = T.pricing;
