@@ -350,6 +350,13 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
   .ls-price__ticks{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.1rem;margin:1.2rem 0 .2rem;padding:0;list-style:none;font-weight:700;font-size:.92rem}
   .ls-price__ticks li::before{content:"✓ ";color:var(--accent-dark)}
   .ls-price__fine{max-width:620px;margin:.8rem auto 0;padding:0 var(--gutter);font-size:.78rem;line-height:1.5;opacity:.7;text-align:center}
+  /* customer transformations (Auna's row under the buy box) */
+  .ls-tf{display:flex;gap:.8rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--gutter,20px) .4rem;scrollbar-width:none;max-width:1020px;margin:0 auto}
+  .ls-tf::-webkit-scrollbar{display:none}
+  .ls-tf figure{flex:0 0 86%;max-width:380px;margin:0;scroll-snap-align:center;display:grid;grid-template-columns:1fr 1fr;gap:3px;border-radius:16px;overflow:hidden;position:relative}
+  @media(min-width:760px){.ls-tf{justify-content:center}.ls-tf figure{flex:0 0 31%}}
+  .ls-tf img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block}
+  .ls-tf span{position:absolute;bottom:8px;padding:.22rem .55rem;border-radius:99px;background:rgba(30,25,20,.75);color:#fff;font-size:.66rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
 </style>
 </head>
 <body>
@@ -483,6 +490,16 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
   </div>
 </div>
 
+
+<!-- ========== customer transformations (Auna's row right under the buy box). Testers' home photos, per Illia. ========== -->
+<section class="section section--tight">
+  <div class="section-head reveal"><h2>Customer <em>Transformations.</em></h2></div>
+  <div class="ls-tf">
+    <figure><img src="/img/smoother/tf1b.webp" alt="Before" width="251" height="376" loading="lazy" decoding="async"><img src="/img/smoother/tf1a.webp" alt="After, with The Line Smoother" width="251" height="376" loading="lazy" decoding="async"><span style="left:8px">Before</span><span style="left:calc(50% + 8px)">After</span></figure>
+    <figure><img src="/img/smoother/tf2b.webp" alt="Before" width="251" height="376" loading="lazy" decoding="async"><img src="/img/smoother/tf2a.webp" alt="After, with The Line Smoother" width="251" height="376" loading="lazy" decoding="async"><span style="left:8px">Before</span><span style="left:calc(50% + 8px)">After</span></figure>
+    <figure><img src="/img/smoother/tf3b.webp" alt="Before" width="251" height="376" loading="lazy" decoding="async"><img src="/img/smoother/tf3a.webp" alt="After, with The Line Smoother" width="251" height="376" loading="lazy" decoding="async"><span style="left:8px">Before</span><span style="left:calc(50% + 8px)">After</span></figure>
+  </div>
+</section>
 
 <!-- ========== reviews ==========
      Aggregate: the real ratings on the supply-side listing for this tube (3256811506370321,
