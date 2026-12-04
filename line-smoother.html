@@ -600,6 +600,8 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
     <div class="ls-price__row"><div><span>Botox, one treatment*</span><b>$435</b></div><i style="--w:72.5%;--c:#b3412f"></i></div>
     <div class="ls-price__row"><div><span>The Line Smoother, one tube</span><b>$23.33</b></div><i style="--w:3.9%;--c:#1f7a3f"></i></div>
     <ul class="ls-price__ticks"><li>No needles</li><li>No appointment</li><li>Washes off tonight</li></ul>
+    <button class="btn btn--accent btn--full btn--lg" onclick="goToCheckout()" id="cta4" style="margin-top:1rem">Try It Risk-Free Today</button>
+    <p style="text-align:center;margin:.5rem 0 0;font-size:.85rem;font-weight:700">60-day money-back guarantee · keep the tube</p>
   </div>
   <p class="ls-price__fine">*Average neuromodulator fee, American Society of Plastic Surgeons, 2023. Botox is a medical treatment. The Line Smoother is makeup: it changes how lines look while it's on.</p>
 </section>
@@ -631,7 +633,7 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
 <section class="section section--tight">
   <div class="section-head reveal"><div class="kicker">60-day money-back guarantee</div><h2>Still Settles Into Your Lines? <em>Every Cent Back.</em></h2><p>Sixty days from the day it arrives, and you keep the tube.</p></div>
   <div class="page-width content-width mid-cta">
-    <button class="btn btn--accent btn--full btn--lg" onclick="goToCheckout()" id="cta3">Add 3 tubes — $69.98</button>
+    <button class="btn btn--accent btn--full btn--lg" onclick="goToCheckout()" id="cta3">Try It Risk-Free — $69.98</button>
     <p id="cta3-sub">$23.33 a tube · free US shipping · 60 days, keep the tube</p>
   </div>
 
@@ -735,13 +737,13 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
   var WORD  = { 1: 'One', 2: 'Two', 3: 'Three' };
   var pack  = 3;
 
-  function btns(){ return ['cta','cta-bar','cta3'].map(function(id){ return document.getElementById(id); }).filter(Boolean); }
+  function btns(){ return ['cta','cta-bar','cta3','cta4'].map(function(id){ return document.getElementById(id); }).filter(Boolean); }
   function noun(n){ return n === 1 ? 'tube' : 'tubes'; }
 
   function paintPack(){
     var p = PRICE[pack].toFixed(2), per = PER[pack];
     document.getElementById('cta').textContent = 'Add ' + pack + ' ' + noun(pack) + ' — $' + p;
-    document.getElementById('cta3').textContent = 'Add ' + pack + ' ' + noun(pack) + ' — $' + p;
+    document.getElementById('cta3').textContent = 'Try It Risk-Free — $' + p;
     document.getElementById('cta-bar').textContent = 'Add ' + pack + ' — $' + p;
     document.getElementById('bb-total').textContent = '$' + p;
     document.getElementById('bb-sub').textContent = pack + ' ' + noun(pack) + (pack > 1 ? ' · $' + per + ' each' : '');
