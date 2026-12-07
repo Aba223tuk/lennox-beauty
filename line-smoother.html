@@ -28,10 +28,15 @@
 <meta property="product:availability" content="in stock">
 <meta property="product:retailer_item_id" content="LB-LINE-3">
 <link rel="preconnect" href="https://90uhee-je.myshopify.com" crossorigin>
+<link rel="preconnect" href="https://connect.facebook.net">
 <link rel="dns-prefetch" href="https://connect.facebook.net">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<!-- Speed (2026-12-06): fonts load without blocking first paint, and without holding the pixel
+     script below (an inline script after a pending stylesheet waits for it). Text shows in the
+     fallback, then swaps. -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Nunito:wght@400;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet"></noscript>
 
 <!-- ============================================================================
      THE LINE SMOOTHER — built 2026-12-02. Read before adding copy.
@@ -83,9 +88,12 @@ fbq('track','ViewContent',{content_name:'The Line Smoother',content_type:'produc
   if (!ok) { window.gtag = function(){}; return; }
   window.dataLayer = window.dataLayer || [];
   window.gtag = function(){ dataLayer.push(arguments); };
-  var s = document.createElement('script'); s.async = true;
-  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + window.GA_ID;
-  document.head.appendChild(s);
+  /* gtag.js (~180 KB) waits for window load so it doesn't compete with the hero and fbevents.js
+     on a slow phone. Calls below queue in dataLayer and replay when it arrives. */
+  function loadGa(){ var s = document.createElement('script'); s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + window.GA_ID;
+    document.head.appendChild(s); }
+  if (document.readyState === 'complete') loadGa(); else window.addEventListener('load', loadGa);
   gtag('js', new Date());
   gtag('config', window.GA_ID, {
     linker: { domains: ['lennoxbeauty.com','www.lennoxbeauty.com','90uhee-je.myshopify.com',
@@ -101,8 +109,10 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
 <script>
 (function(c,l,a,r,i,t,y){
   c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-  t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-  y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  function go(){t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+  y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);}
+  /* after window load: off the critical path, same as gtag above */
+  if(l.readyState==="complete")go();else c.addEventListener("load",go);
 })(window,document,"clarity","script","yt81wrl3jp");
 </script>
 
@@ -458,17 +468,17 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
       <div class="packs" role="radiogroup" aria-label="How many tubes">
         <button class="pack is-on" type="button" role="radio" aria-checked="true" data-pack="3">
           <span class="pack__tag">Most popular</span>
-          <span class="pack__dot"></span><img class="pack__img" src="/img/smoother/card.webp" alt="" width="46" height="46">
+          <span class="pack__dot"></span><img class="pack__img" src="/img/smoother/card-160.webp" alt="" width="46" height="46">
           <span><span class="pack__n">Buy 2, get 1 free</span><span class="pack__sub">Home, bag, and a spare</span></span>
           <span class="pack__p">$69.98<small>$23.33 each</small><em class="pack__save">You save $34.99</em></span>
         </button>
         <button class="pack" type="button" role="radio" aria-checked="false" data-pack="2">
-          <span class="pack__dot"></span><img class="pack__img" src="/img/smoother/card.webp" alt="" width="46" height="46">
+          <span class="pack__dot"></span><img class="pack__img" src="/img/smoother/card-160.webp" alt="" width="46" height="46">
           <span><span class="pack__n">2 tubes</span><span class="pack__sub">One for home, one for the bag</span></span>
           <span class="pack__p">$54.99<small>$27.50 each</small><em class="pack__save">You save $14.99</em></span>
         </button>
         <button class="pack" type="button" role="radio" aria-checked="false" data-pack="1">
-          <span class="pack__dot"></span><img class="pack__img" src="/img/smoother/card.webp" alt="" width="46" height="46">
+          <span class="pack__dot"></span><img class="pack__img" src="/img/smoother/card-160.webp" alt="" width="46" height="46">
           <span><span class="pack__n">1 tube</span><span class="pack__sub">Try it</span></span>
           <span class="pack__p">$34.99</span>
         </button>
@@ -585,8 +595,8 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
   <div class="section-head reveal"><h2>See The Difference <em>For Yourself.</em></h2><p>Same face, same room. Shot at home on her phone.</p></div>
   <div class="page-width">
     <div class="ls-ba">
-      <img src="/img/smoother/ba-after.webp" alt="After: with The Line Smoother" loading="lazy" decoding="async">
-      <div class="ls-ba__top"><img src="/img/smoother/ba-before.webp" alt="Before: without it" loading="lazy" decoding="async"></div>
+      <img src="/img/smoother/ba-after.webp" alt="After: with The Line Smoother" width="654" height="817" loading="lazy" decoding="async">
+      <div class="ls-ba__top"><img src="/img/smoother/ba-before.webp" alt="Before: without it" width="654" height="817" loading="lazy" decoding="async"></div>
       <span class="ls-ba__tag" style="left:12px">Before</span><span class="ls-ba__tag" style="right:12px">After</span>
       <span class="ls-ba__line"></span>
       <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after">
@@ -711,7 +721,7 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
 </footer>
 
 <div class="sticky-atc">
-  <img class="sticky-atc__img" src="/img/smoother/card.webp" alt="" width="144" height="144" loading="lazy">
+  <img class="sticky-atc__img" src="/img/smoother/card-160.webp" alt="" width="144" height="144" loading="lazy">
   <div class="sticky-atc__info">
     <div class="sticky-atc__title">The Line Smoother</div>
     <div class="sticky-atc__price"><span id="bb-total">$69.98</span> · <span id="bb-sub">3 tubes · $23.33 each</span></div>
@@ -907,7 +917,7 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
   });
 </script>
 
-<script src="/theme.js?v=8971ae9" defer></script>
+<script src="/theme.js?v=spd1" defer></script>
 <script src="/cart.js?v=capi1" defer></script>
 <div data-lb-exit hidden
   data-lead="line-smoother-welcome15-exit"
@@ -917,6 +927,7 @@ src="https://www.facebook.com/tr?id=2111917956205326&ev=PageView&noscript=1"></n
   data-thanks="Your code: WELCOME15. It takes 15% off your whole order at checkout, once per customer."
   data-fine="A few emails a year, never daily. Unsubscribe in one click."></div>
 <script src="/signup.js?v=2" defer></script>
-<script src="/chatbot.js" defer></script>
+<!-- chat widget is not needed for first paint: load it after window load -->
+<script>(function(){function go(){var s=document.createElement('script');s.src='/chatbot.js';document.body.appendChild(s)}if(document.readyState==='complete')go();else window.addEventListener('load',go)})();</script>
 </body>
 </html>

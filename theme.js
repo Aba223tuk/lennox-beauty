@@ -59,7 +59,12 @@
     }
     window.addEventListener('resize', function () { if (panel.classList.contains('is-open')) place(); });
     function set(open) {
-      if (open) { if (head) head.classList.remove('is-hidden'); place(); }
+      if (open) {
+        if (head) head.classList.remove('is-hidden'); place();
+        /* drawer thumbnails load on first open: the closed drawer is visibility:hidden over the
+           viewport, so loading="lazy" still fetched the menu images (silk-09 alone is 146 KB) on every page view */
+        $$('img[data-src]', panel).forEach(function (i) { i.src = i.getAttribute('data-src'); i.removeAttribute('data-src'); });
+      }
       btn.classList.toggle('is-open', open);
       btn.setAttribute('aria-expanded', open ? 'true' : 'false');
       panel.classList.toggle('is-open', open);
@@ -355,7 +360,7 @@
     var dr = $('#siteDrawer');
     if (dr) {
       var row = function (p) {
-        return '<a class="dr-row" href="' + p.url + '"><img src="' + p.img + '" alt="" width="56" height="56" loading="lazy">' +
+        return '<a class="dr-row" href="' + p.url + '"><img data-src="' + p.img + '" alt="" width="56" height="56">' +
           '<span><b>' + p.name + '</b><small>' + p.price + '</small></span></a>';
       };
       var foot = $('.drawer-foot', dr);
