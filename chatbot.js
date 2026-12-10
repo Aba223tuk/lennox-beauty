@@ -95,7 +95,7 @@
 
     results: "Flyaways smooth immediately, from the first application.\n\nThe full effect — hair that stays smooth through humid days — builds over 2–4 weeks of regular use. That's why most people take the 3-bottle set.",
 
-    guarantee: "30 days, no risk.\n\nUse it for a month. If your hair isn't noticeably smoother, email " + EMAIL_LINK + " and we refund every cent — you don't even ship the bottle back. No returns, no forms.",
+    guarantee: "60 days, no risk.\n\nUse it for two months. If your hair isn't noticeably smoother, email " + EMAIL_LINK + " and we refund every cent — you don't even ship the bottle back. No returns, no forms.",
 
     maker: "Straight answer: we don't make The Silk Serum ourselves — it's produced by a manufacturing partner, and the bottle that arrives carries their label rather than ours.\n\nWe'd rather tell you that up front than have it surprise you at the door.",
 
@@ -133,7 +133,7 @@
 
     d_colours: "Three: grey, pink and green. Same drill, same box, same price — pick on the page before you add to cart.",
 
-    d_guarantee: "30 days, no risk.\n\nIf it isn't for you, email " + EMAIL_LINK + " and we refund every cent — you keep it, no returns to mail, no forms.",
+    d_guarantee: "60 days, no risk.\n\nIf it isn't for you, email " + EMAIL_LINK + " and we refund every cent — you keep it, no returns to mail, no forms.",
 
     d_maker: "Straight answer: we don't build the drill ourselves — it's made by a manufacturing partner, and it may carry their markings rather than ours.\n\nWe'd rather tell you that up front than have it surprise you at the door.",
 
@@ -154,7 +154,7 @@
 
     l_trays: "The numbers are volume — higher is denser.\n\n• 30·40·80·100 — a lighter look\n• 120·150·80·100 — a fuller one\n\nSame price either way; pick on the page before you add to cart.",
 
-    l_guarantee: "30 days, no risk.\n\nIf it isn't for you, email " + EMAIL_LINK + " and we refund every cent — you keep it, no returns to mail, no forms.",
+    l_guarantee: "60 days, no risk.\n\nIf it isn't for you, email " + EMAIL_LINK + " and we refund every cent — you keep it, no returns to mail, no forms.",
 
     l_maker: "Straight answer: we don't make the clusters ourselves — they come from a manufacturing partner, and the trays may carry their markings rather than ours.\n\nWe'd rather tell you that up front than have it surprise you at the door.",
 

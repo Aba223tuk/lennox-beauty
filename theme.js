@@ -318,7 +318,7 @@
   function panel(id, title, list) {
     return '<div class="mm-panel" id="' + id + '" hidden><div class="mm-panel__inner">' +
       '<div class="mm-pitch"><h2>' + title + '</h2><ul>' +
-      '<li>Free US shipping, tracked</li><li>30-day money-back guarantee</li><li>No subscription</li></ul>' +
+      '<li>Free US shipping, tracked</li><li>60-day money-back guarantee</li><li>No subscription</li></ul>' +
       '<a class="sb-btn sb-btn--sand mm-all" href="/catalog">Shop all</a></div>' +
       '<div class="mm-cards">' + list.map(card).join('') + '</div></div></div>';
   }
