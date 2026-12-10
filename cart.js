@@ -337,10 +337,9 @@
     { name: 'Nails', url: '/nail-drill', img: '/img/nail/card.webp' },
     { name: 'Hair', url: '/silk-serum', img: '/img/silk/silk-07.webp' }
   ];
-  /* 60 days on the roll-on, 30 on everything else — the footer of each page says the same. */
-  function guaranteeDays(lines) {
-    var t = tally(lines).q;
-    return t.roll && !t.lash && !t.drill && !t.serum ? 60 : 30;
+  /* 60 days on everything — the footer of each page says the same. */
+  function guaranteeDays() {
+    return 60;
   }
 
   function build() {
